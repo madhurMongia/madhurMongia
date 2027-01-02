@@ -7,19 +7,19 @@ export const HOST = 'madhur@mongia';
 export const GITHUB_SINCE = '2019-05-31';
 
 export const PROFILE = [
-  ['Work', 'PepsiCo, backend'],
+  ['Work', 'PepsiCo, AI agents & backend'],
   ['Before', 'Kleros, Samsung R&D, Ringover'],
   ['Location', 'Gurgaon, IN (UTC+5:30)'],
   ['Uptime', null], // filled from GITHUB_SINCE
-  ['Focus', 'distributed systems, agentic workflows'],
+  ['Focus', 'AI agents, distributed systems'],
 ];
 
 export const STACK = [
-  ['Languages', 'TypeScript, Java, Python, SQL'],
-  ['Backend', 'Node.js, NestJS, Spring Boot'],
-  ['Data', 'Kafka, PostgreSQL, Redis, Couchbase'],
-  ['Cloud', 'AWS ECS, MSK, SQS'],
-  ['AI', 'agents, MCP, tool calling, evals'],
+  ['Languages', 'Python, TypeScript, Java, SQL'],
+  ['AI', 'LangGraph, Bedrock, MCP, evals'],
+  ['Backend', 'Node.js, NestJS, FastAPI, Spring'],
+  ['Data', 'Kafka, Postgres, DynamoDB, Redis'],
+  ['Cloud', 'AWS ECS, Lambda, Bedrock, MSK'],
   ['Frontend', 'React, Next.js'],
 ];
 
@@ -37,13 +37,13 @@ export const LINKS = {
 };
 
 export const NOW = [
-  "Day job: event-driven services on PepsiCo's loyalty platform (Java, Node.js, Kafka).",
-  'After hours: building AI agents with tool calling, MCP and evals.',
-  'Open to: conversations about distributed systems and agentic workflows.',
+  "Day job: LangGraph AI loyalty agents (AWS Bedrock AgentCore) and event-driven services at PepsiCo (Python, TypeScript, Java, Kafka).",
+  'After hours: agentic workflows, tool calling, MCP, and automated evals.',
+  'Open to: conversations about AI agents, agentic workflows, and distributed systems.',
 ];
 
 export const WORK = [
-  { years: '2026-now', org: 'PepsiCo', role: 'Senior Software Engineer', what: 'loyalty platform: Shopify bridge, Kafka, Postgres outbox' },
+  { years: '2026-now', org: 'PepsiCo', role: 'Senior Software Engineer', what: 'loyalty platform: LangGraph AI agents (Bedrock), Shopify bridge, Kafka, Postgres outbox' },
   { years: '2024-2026', org: 'Kleros', role: 'Senior Full Stack Engineer', what: 'Proof of Humanity v2: web app, contracts, subgraphs, bots' },
   { years: '2023-2024', org: 'Samsung R&D', role: 'Software Engineer', what: 'event-processing pipelines, Elasticsearch tiering' },
   { years: '2022-2023', org: 'Ringover', role: 'Backend Engineer', what: 'CRM integrations, real-time notifications' },

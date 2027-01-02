@@ -3,9 +3,9 @@
   <img width="100%" alt="ASCII portrait of Madhur Mongia next to a neofetch-style summary: backend engineer at PepsiCo, previously Kleros, Samsung R&D and Ringover; distributed systems and AI agents in TypeScript, Java and Python; live GitHub stats." src="https://raw.githubusercontent.com/madhurMongia/madhurMongia/output/card-light.svg">
 </picture>
 
-Hi, I'm Madhur. I build distributed systems and, lately, AI agents and agentic workflows, mostly in TypeScript, Java and Python. I work on event-driven services at PepsiCo, and before that I spent two years building [Proof of Humanity](https://v2.proofofhumanity.id) at Kleros.
+Hi, I'm Madhur. I build AI agents, agentic workflows, and distributed systems in Python, TypeScript, and Java. At PepsiCo I work on LangGraph loyalty agents (AWS Bedrock AgentCore) and event-driven microservices, and before that I spent two years building [Proof of Humanity](https://v2.proofofhumanity.id) at Kleros.
 
-The quickest way to reach me is [email](mailto:madhurmongia33@gmail.com) or [LinkedIn](https://www.linkedin.com/in/madhurmongia). I'm on IST (UTC+5:30), and I'm happy to talk about distributed systems, AI agents, or anything in my repos.
+The quickest way to reach me is [email](mailto:madhurmongia33@gmail.com) or [LinkedIn](https://www.linkedin.com/in/madhurmongia). I'm on IST (UTC+5:30), and I'm happy to talk about AI agents, distributed systems, or anything in my repos.
 
 This repo is also an MCP server, so your agent can ask about me directly:
 
@@ -20,9 +20,9 @@ Then ask it something like "what's Madhur's stack?" or "how do I reach him?" It 
 
 ```text
 # now
-- Day job: event-driven services on PepsiCo's loyalty platform (Java, Node.js, Kafka).
-- After hours: building AI agents with tool calling, MCP and evals.
-- Open to: conversations about distributed systems and agentic workflows.
+- Day job: LangGraph AI loyalty agents (AWS Bedrock AgentCore) and event-driven services at PepsiCo (Python, TypeScript, Java, Kafka).
+- After hours: agentic workflows, tool calling, MCP, and automated evals.
+- Open to: conversations about AI agents, agentic workflows, and distributed systems.
 ```
 
 </details>
@@ -31,7 +31,7 @@ Then ask it something like "what's Madhur's stack?" or "how do I reach him?" It 
 <summary><code>$ ls -l ~/work</code></summary>
 
 ```text
-drwxr-xr-x  2026-now   pepsico/      loyalty platform: Shopify bridge, Kafka, Postgres outbox
+drwxr-xr-x  2026-now   pepsico/      loyalty platform: LangGraph AI agents (Bedrock), Shopify bridge, Kafka, Postgres outbox
 drwxr-xr-x  2024-2026  kleros/       Proof of Humanity v2: web app, contracts, subgraphs, bots
 drwxr-xr-x  2023-2024  samsung-rnd/  event-processing pipelines, Elasticsearch tiering
 drwxr-xr-x  2022-2023  ringover/     CRM integrations, real-time notifications
@@ -46,10 +46,10 @@ drwxr-xr-x  2022-2023  ringover/     CRM integrations, real-time notifications
 MADHUR(1)                      User Commands                      MADHUR(1)
 
 NAME
-       madhur - software engineer: distributed systems, AI agents
+       madhur - software engineer: AI agents, agentic workflows, distributed systems
 
 SYNOPSIS
-       madhur [--backend] [--agents] [--on-call]
+       madhur [--agents] [--backend] [--on-call]
 
 DESCRIPTION
        Builds production systems end to end: event-driven backends, data
